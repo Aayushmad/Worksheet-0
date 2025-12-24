@@ -1,0 +1,12 @@
+#include <stdio.h>
+
+int main() {
+    int arr[3] = {10, 30, 2000};
+    int *ptr = arr;
+
+    for (int i = 0; i < 3; i++) {
+        printf("Value: %d, Address: %p\n", *(ptr + i), (ptr + i));
+    }
+
+    return 0;
+}
